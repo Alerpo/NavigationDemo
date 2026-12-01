@@ -11,3 +11,7 @@ data object Screen2 : NavKey
 
 @Serializable
 data object Screen3 : NavKey
+
+// Новый маршрут с аргументом
+@Serializable
+data class Screen3WithArgs(val message: String) : NavKey
